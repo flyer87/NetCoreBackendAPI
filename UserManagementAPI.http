@@ -1,0 +1,40 @@
+@UserManagementAPI_HostAddress = http://localhost:5069
+
+GET {{UserManagementAPI_HostAddress}}
+Authorization: Bearer my-secret-token-12345
+Accept: application/json
+
+### Get all users
+GET {{UserManagementAPI_HostAddress}}/users
+Authorization: Bearer my-secret-token-12345
+Accept: application/json
+
+### Get user by ID
+GET {{UserManagementAPI_HostAddress}}/users/1
+Authorization: Bearer my-secret-token-12345
+Accept: application/json
+
+### Create a new user
+POST {{UserManagementAPI_HostAddress}}/users
+Authorization: Bearer my-secret-token-12345
+Content-Type: application/json
+
+{
+  "username": "jdoe",
+  "name": "Jodo",
+  "email": "jdoe@e"
+}
+
+### Update a user
+PUT {{UserManagementAPI_HostAddress}}/users/1
+Authorization: Bearer my-secret-token-12345
+Content-Type: application/json
+
+{
+  "name": "John",
+  "email": "john.doe@example.com"
+}
+
+### Delete a user
+DELETE {{UserManagementAPI_HostAddress}}/users/1
+Authorization: Bearer my-secret-token-12345
